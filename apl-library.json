@@ -1,0 +1,20 @@
+{
+  "name": "mcap_ros1_support",
+  "package": "mcap-ros1-support",
+  "version": "1.0.0",
+  "title": "مكتبة mcap_ros1_support — مكتبة mcap_ros1 للغة APL للغة APL",
+  "description": "مكتبة mcap_ros1 للغة APL. كلمات عربية للغة APL تلف حزمة mcap_ros1.",
+  "entry": "mcap_ros1_support_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcap-ros1-support"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcap_ros1_support"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcap_ros1_support"
+}
